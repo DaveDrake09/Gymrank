@@ -5,3 +5,5 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
 })
+SUPABASE_URL: "https://xxxx.supabase.co",
+SUPABASE_ANON_KEY: "sb_publishable_xxxx"
