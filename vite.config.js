@@ -1,4 +1,6 @@
-window.GYMRANK_CONFIG = {
-  SUPABASE_URL: "KLISTRA_URL_HÄR",
-  SUPABASE_ANON_KEY: "KLISTRA_NYCKEL_HÄR"
-};
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+})
